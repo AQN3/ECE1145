@@ -2,42 +2,64 @@
 
 | Contributors | Role              |
 |--------------|-------------------|
-| Anh Nguyen   | Recorder          |
-| Beryl Sin    | Checker / Monitor |
-| Tanvi Verma  | Coordinator       | 
+| Anh Nguyen   | Recorder / Checker / Monitor / Coordinator |
+| Beryl Sin    | Checker / Monitor / Recorder / Coordinator |
+| Tanvi Verma  | Coordinator / Checker / Monitor / Recorder | 
 
-## Pushing to Specific Branches
-Use `git push origin source:destination`
+# HotCiv
 
-## Using Tags
-Use `git tag -a <tag-name> <commit reference> -m '<message>'` to tag a commit </br>
-Use `git checkout <tag-name>` to see source code from a specific tag
+**HotCiv** is a turn-based strategy board game inspired by Civilization. Players control cities, manage units, and compete for dominance on a tile-based map. The game emphasizes strategy, resource management, and tactical combat.
 
-## Git log
-Use `git log --no-walk --tags --pretty="%h %d %s" --decorate=full` for a pretty log file of tag history</br>
-Append ` > log.log` to the command to updated the `log.log` file</br>
+---
 
-## Creating and Deleting Branches
-Use `git checkout -b <branch name>` to create a branch </br>
-To view all branches, use `git branch` </br>
-To switch to a different branch, use `git checkout <branch name>` </br>
-Use `git branch -d <branch name>` to delete a branch </br>
-Ensure that you are on a different branch before deleting that branch
+## Game Overview
 
-## Opening Pull Requests
-To initiate a pull request:
-</br> 1. Create a branch
-</br> 2. Do `git add .` to add all changes under that branch
-</br> 3. Do `git commit -m '<description>'`
-</br> 4. Do `git push origin <branch name>` </br>
-After pushing from a different branch, create a pull request by clicking the link (if PR is not automatically made)
-![img.png](md_imgs/img.png)
+Players take turns performing actions, including:
 
-You can then add a description and assign reviewers
-![img2.png](md_imgs/img2.png)
+- Moving units across the map.  
+- Attacking enemy units and capturing cities.  
+- Producing new units or buildings in controlled cities.  
+- Expanding territory and managing resources strategically.
 
-Once approved, you can complete the merge request
+The game ends when a victory condition is met, such as:
 
-> [!NOTE]  
-> Would recommend not pushing from the main branch
-> 
+- Conquering all opponent cities.  
+- Reaching a predefined turn limit with the highest score.  
+
+---
+
+## How to Play
+
+1. **Start a New Game:**  
+   Run the main class (`HotCivGame.java`) to initialize the game.
+
+2. **Game Turns:**  
+   - Players alternate turns.  
+   - On your turn, select a unit and move it to an adjacent tile.  
+   - Units can attack enemy units or occupy cities.
+
+3. **Cities:**  
+   - Cities can produce units or buildings.  
+   - Control over cities increases resources and strategic advantage.
+
+4. **Victory:**  
+   - Capture all enemy cities or reach the highest score by the end of the turn limit.  
+
+---
+
+## Game Components
+
+- **Units:** Each unit has movement points, attack strength, and defense strength.  
+- **Cities:** Cities produce units and provide resources.  
+- **Map:** A grid-based world consisting of different terrain types, such as plains, forests, and mountains.  
+- **Players:** Two or more players compete in a turn-based fashion.
+
+---
+
+## Features
+
+- Turn-based gameplay with clear player actions.  
+- Unit combat mechanics with attack and defense calculations.  
+- City management and unit production system.  
+- Flexible map generation for replayability.  
+
